@@ -1,0 +1,6 @@
+.vs/
+*.user
+*.suo
+BuildLog.xml
+~$*
+.ipynb_checkpoints/
